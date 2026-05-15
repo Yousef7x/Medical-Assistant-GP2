@@ -1,0 +1,50 @@
+{
+  "candidates": [
+    {
+      "label": "Pneumonia",
+      "icd": "j17, j18",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient reports symptoms consistent with pneumonia, including cough and shortness of breath. The literature highlights the complexity of pneumonia diagnosis and management, particularly in young patients, which aligns with the patient's age and symptomatology.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Chest X-ray",
+        "Sputum culture",
+        "Complete blood count (CBC)"
+      ],
+      "pubmed_summary": "The literature discusses the challenges in diagnosing and managing pneumonia, emphasizing the need for timely intervention and the variety of potential pathogens involved [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "35488832",
+          "title": "Aspiration pneumonia.",
+          "journal": "Revista espanola de quimioterapia : publicacion oficial de la Sociedad Espanola de Quimioterapia",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35488832/"
+        },
+        {
+          "pmid": "30955516",
+          "title": "Community-acquired Pneumonia and Hospital-acquired Pneumonia.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955516/"
+        },
+        {
+          "pmid": "38634891",
+          "title": "Challenges in the treatment of pediatric Mycoplasma pneumoniae pneumonia.",
+          "journal": "European journal of pediatrics",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38634891/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 8.524,
+    "prompt_tokens": 2498,
+    "completion_tokens": 159,
+    "pubmed_errors": []
+  }
+}

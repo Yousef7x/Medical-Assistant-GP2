@@ -1,0 +1,50 @@
+{
+  "candidates": [
+    {
+      "label": "CARDIAC DYSRHYTHMIAS",
+      "icd": "",
+      "ccsr": "CIR017",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient's lab results indicate an elevated anion gap and potassium level, which can contribute to cardiac dysrhythmias. The literature highlights the relationship between hyperkalemia and the risk of cardiac dysrhythmias, supporting this candidate.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Electrocardiogram (ECG)",
+        "Serum potassium level",
+        "Cardiac monitoring"
+      ],
+      "pubmed_summary": "The literature discusses the significant risk of cardiac dysrhythmias associated with hyperkalemia, emphasizing the need for careful management of potassium levels to prevent severe cardiac events [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "29731287",
+          "title": "Controversies in Management of Hyperkalemia.",
+          "journal": "The Journal of emergency medicine",
+          "year": 2018,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29731287/"
+        },
+        {
+          "pmid": "26794588",
+          "title": "Thermoregulatory disorders and illness related to heat and cold stress.",
+          "journal": "Autonomic neuroscience : basic & clinical",
+          "year": 2016,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26794588/"
+        },
+        {
+          "pmid": "39242062",
+          "title": "Sleep apnea is a common and dangerous cardiovascular risk factor.",
+          "journal": "Current problems in cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39242062/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 5.894,
+    "prompt_tokens": 2896,
+    "completion_tokens": 179,
+    "pubmed_errors": []
+  }
+}

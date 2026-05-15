@@ -1,0 +1,101 @@
+{
+  "final_decision": "binary 915d",
+  "encoders_for_dense": {
+    "bge-base": "BAAI/bge-base-en-v1.5",
+    "biolord": "FremyCompany/BioLORD-2023"
+  },
+  "demographics_appended": [
+    "AGE",
+    "SEX_F",
+    "SEX_M"
+  ],
+  "n_train": 50000,
+  "n_gold_test": 10000,
+  "n_noisy_test": 40,
+  "xgb_params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "objective": "multi:softprob",
+    "tree_method": "hist",
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "random_seed": 42,
+  "metrics": [
+    {
+      "representation": "binary 915d",
+      "dim": 915,
+      "gold_top1": 0.9969,
+      "gold_top3": 1.0,
+      "gold_macroF1": 0.9964,
+      "noisy_top1": 0.975,
+      "noisy_top3": 1.0,
+      "noisy_macroF1": 0.952,
+      "drop_top1": 0.0219,
+      "drop_macroF1": 0.0444
+    },
+    {
+      "representation": "whole-text bge-base 771d",
+      "dim": 771,
+      "gold_top1": 0.993,
+      "gold_top3": 0.9998,
+      "gold_macroF1": 0.9858,
+      "noisy_top1": 0.9,
+      "noisy_top3": 0.975,
+      "noisy_macroF1": 0.8,
+      "drop_top1": 0.093,
+      "drop_macroF1": 0.1858
+    },
+    {
+      "representation": "mean-pool bge-base 771d",
+      "dim": 771,
+      "gold_top1": 0.9938,
+      "gold_top3": 1.0,
+      "gold_macroF1": 0.9929,
+      "noisy_top1": 0.85,
+      "noisy_top3": 0.925,
+      "noisy_macroF1": 0.7698,
+      "drop_top1": 0.1438,
+      "drop_macroF1": 0.2232
+    },
+    {
+      "representation": "whole-text biolord 771d",
+      "dim": 771,
+      "gold_top1": 0.9787,
+      "gold_top3": 0.9996,
+      "gold_macroF1": 0.9769,
+      "noisy_top1": 0.275,
+      "noisy_top3": 0.525,
+      "noisy_macroF1": 0.1873,
+      "drop_top1": 0.7037,
+      "drop_macroF1": 0.7896
+    },
+    {
+      "representation": "mean-pool biolord 771d",
+      "dim": 771,
+      "gold_top1": 0.9945,
+      "gold_top3": 1.0,
+      "gold_macroF1": 0.9936,
+      "noisy_top1": 0.9,
+      "noisy_top3": 1.0,
+      "noisy_macroF1": 0.8179,
+      "drop_top1": 0.0945,
+      "drop_macroF1": 0.1757
+    },
+    {
+      "representation": "tfidf 2670d",
+      "dim": 2670,
+      "gold_top1": 0.9942,
+      "gold_top3": 0.9999,
+      "gold_macroF1": 0.993,
+      "noisy_top1": 0.825,
+      "noisy_top3": 0.975,
+      "noisy_macroF1": 0.7583,
+      "drop_top1": 0.1692,
+      "drop_macroF1": 0.2346
+    }
+  ]
+}

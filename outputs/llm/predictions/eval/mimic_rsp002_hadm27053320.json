@@ -1,0 +1,50 @@
+{
+  "candidates": [
+    {
+      "label": "PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS)",
+      "icd": "",
+      "ccsr": "RSP002",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient is 91 years old, placing them at increased risk for pneumonia due to age-related immune changes. However, there are no specific symptoms or imaging results provided to confirm pneumonia.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Chest X-ray",
+        "Sputum culture",
+        "Blood cultures"
+      ],
+      "pubmed_summary": "The literature highlights that older adults are at higher risk for pneumonia due to immunosenescence and comorbidities, emphasizing the need for timely diagnosis and management [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "35488832",
+          "title": "Aspiration pneumonia.",
+          "journal": "Revista espanola de quimioterapia : publicacion oficial de la Sociedad Espanola de Quimioterapia",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35488832/"
+        },
+        {
+          "pmid": "30955516",
+          "title": "Community-acquired Pneumonia and Hospital-acquired Pneumonia.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955516/"
+        },
+        {
+          "pmid": "38634891",
+          "title": "Challenges in the treatment of pediatric Mycoplasma pneumoniae pneumonia.",
+          "journal": "European journal of pediatrics",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38634891/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 6.326,
+    "prompt_tokens": 2260,
+    "completion_tokens": 169,
+    "pubmed_errors": []
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "candidates": [
+    {
+      "label": "Atrial fibrillation",
+      "icd": "I48.91",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's report of irregular heartbeats aligns with symptoms commonly associated with atrial fibrillation. Additionally, the literature discusses the prevalence and management of atrial fibrillation, particularly in older adults, which supports the candidate.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Electrocardiogram (ECG)",
+        "Holter monitor",
+        "Echocardiogram"
+      ],
+      "pubmed_summary": "The literature highlights the significance of atrial fibrillation in older populations and its management, indicating a strong correlation with the patient's symptoms of irregular heartbeats [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "40034815",
+          "title": "Perioperative atrial fibrillation.",
+          "journal": "BJA education",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40034815/"
+        },
+        {
+          "pmid": "38442287",
+          "title": "Frailty, genetic predisposition, and incident atrial fibrillation.",
+          "journal": "European heart journal",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38442287/"
+        },
+        {
+          "pmid": "28916675",
+          "title": "Atrial Fibrillation and Microbleeds.",
+          "journal": "Stroke",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28916675/"
+        },
+        {
+          "pmid": "40701674",
+          "title": "Anticoagulants for Atrial Fibrillation in Survivors of Intracranial Hemorrhage: A Meta-Analysis of Randomized Trials.",
+          "journal": "Journal of the American College of Cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40701674/"
+        },
+        {
+          "pmid": "30561633",
+          "title": "Atrial fibrillation ablation in heart failure.",
+          "journal": "European heart journal",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30561633/"
+        }
+      ]
+    },
+    {
+      "label": "CARDIAC DYSRHYTHMIAS",
+      "icd": "",
+      "ccsr": "CIR017",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient's symptoms of irregular heartbeats and dizziness suggest potential cardiac dysrhythmias. The literature emphasizes the serious implications of dysrhythmias, particularly in the context of electrolyte imbalances and other risk factors.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Electrocardiogram (ECG)",
+        "Echocardiogram",
+        "Electrophysiological study"
+      ],
+      "pubmed_summary": "The literature discusses the critical nature of cardiac dysrhythmias and their management, particularly in patients with underlying conditions, which moderately supports this candidate [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "29731287",
+          "title": "Controversies in Management of Hyperkalemia.",
+          "journal": "The Journal of emergency medicine",
+          "year": 2018,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29731287/"
+        },
+        {
+          "pmid": "26794588",
+          "title": "Thermoregulatory disorders and illness related to heat and cold stress.",
+          "journal": "Autonomic neuroscience : basic & clinical",
+          "year": 2016,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26794588/"
+        },
+        {
+          "pmid": "39242062",
+          "title": "Sleep apnea is a common and dangerous cardiovascular risk factor.",
+          "journal": "Current problems in cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39242062/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 12.968,
+    "prompt_tokens": 3498,
+    "completion_tokens": 329,
+    "pubmed_errors": []
+  }
+}

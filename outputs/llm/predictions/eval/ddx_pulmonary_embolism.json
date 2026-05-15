@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "label": "Pulmonary embolism",
+      "icd": "i26",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient presents with sharp chest pain, shortness of breath, and a recent history of immobility, which are classic symptoms of pulmonary embolism. The literature supports the association between recent surgery and the risk of pulmonary embolism, particularly in the context of venous thromboembolism.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "CT pulmonary angiography",
+        "D-dimer test",
+        "Ultrasound of lower extremities"
+      ],
+      "pubmed_summary": "The literature highlights the critical nature of diagnosing pulmonary embolism, emphasizing its varied presentation and the importance of recent surgical history as a risk factor for venous thromboembolism [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "31504429",
+          "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS).",
+          "journal": "European heart journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+        },
+        {
+          "pmid": "30955521",
+          "title": "Pulmonary Embolism.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955521/"
+        },
+        {
+          "pmid": "35953217",
+          "title": "Diagnosis and Management of Pulmonary Embolism.",
+          "journal": "Emergency medicine clinics of North America",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35953217/"
+        },
+        {
+          "pmid": "36805291",
+          "title": "Managing Pulmonary Embolism.",
+          "journal": "Annals of emergency medicine",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36805291/"
+        },
+        {
+          "pmid": "34537152",
+          "title": "Venous Thromboembolism and Pulmonary Embolism: Strategies for Prevention and Management.",
+          "journal": "The Surgical clinics of North America",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34537152/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 8.836,
+    "prompt_tokens": 1880,
+    "completion_tokens": 186,
+    "pubmed_errors": []
+  }
+}

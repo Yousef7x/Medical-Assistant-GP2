@@ -1,0 +1,8 @@
+experiment_id,stage,approach,model,window_hours,lab_threshold,label_threshold,feature_set,n_features,n_classes,n_train,val_top1,val_top3,val_macro_f1,val_weighted_f1,decision,notes,val_p3,val_r3,val_p5,val_r5,val_macro_auroc,val_micro_auroc,val_macro_auprc,val_micro_auprc
+init_sl_lr,init,single_seq1,lr,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,0.2361,0.4117,0.1265,0.1897,,,,,,,,,,
+init_sl_rf,init,single_seq1,rf,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,0.3348,0.5342,0.1956,0.2767,,,,,,,,,,
+init_sl_xgb,init,single_seq1,xgb,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,0.3751,0.5834,0.2695,0.3433,,,,,,,,,,
+init_ml_lr,init,multilabel_seq3,lr,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,,,,,,,0.167,0.2981,0.1325,0.3886,0.7784,0.7862,0.144,0.1445
+init_ml_rf,init,multilabel_seq3,rf,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,,,,,,,0.2667,0.4689,0.2008,0.5799,0.8172,0.8721,0.2247,0.308
+init_ml_xgb,init,multilabel_seq3,xgb,24,presence>=0.05,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,871,56,50000,,,,,,,0.2624,0.4608,0.1969,0.5694,0.813,0.8606,0.2363,0.305
+lab_pf_0.02,lab_threshold,single_seq1,xgb,24,presence>=0.02,"frac>=0.5%, rate<=0.30",8stat+ind+abn+demo,1162,56,50000,0.3859,0.5931,0.2836,0.3548,,,,,,,,,,

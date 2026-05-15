@@ -1,0 +1,117 @@
+{
+  "candidates": [
+    {
+      "label": "Pulmonary embolism",
+      "icd": "i26",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's symptoms of sharp chest pain, shortness of breath, and recent immobility are highly suggestive of pulmonary embolism. The literature supports the diagnosis with guidelines and management strategies for acute pulmonary embolism.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "CT pulmonary angiography",
+        "D-dimer test",
+        "echocardiogram"
+      ],
+      "pubmed_summary": "The literature emphasizes the importance of recognizing the varied presentations of pulmonary embolism and outlines management strategies, including anticoagulation and thrombolysis, which are critical for patient outcomes [Practice Guideline], [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "31504429",
+          "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS).",
+          "journal": "European heart journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+        },
+        {
+          "pmid": "30955521",
+          "title": "Pulmonary Embolism.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955521/"
+        },
+        {
+          "pmid": "35953217",
+          "title": "Diagnosis and Management of Pulmonary Embolism.",
+          "journal": "Emergency medicine clinics of North America",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35953217/"
+        },
+        {
+          "pmid": "36805291",
+          "title": "Managing Pulmonary Embolism.",
+          "journal": "Annals of emergency medicine",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36805291/"
+        },
+        {
+          "pmid": "34537152",
+          "title": "Venous Thromboembolism and Pulmonary Embolism: Strategies for Prevention and Management.",
+          "journal": "The Surgical clinics of North America",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34537152/"
+        }
+      ]
+    },
+    {
+      "label": "ACUTE PULMONARY EMBOLISM",
+      "icd": "",
+      "ccsr": "CIR013",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's acute symptoms, including severe chest pain and difficulty breathing, align with the clinical presentation of acute pulmonary embolism. The retrieved literature discusses diagnostic and management strategies that are relevant to the patient's condition.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "CT pulmonary angiography",
+        "D-dimer test",
+        "echocardiogram"
+      ],
+      "pubmed_summary": "Recent reviews highlight the critical nature of acute pulmonary embolism and the need for timely diagnosis and management, reinforcing the urgency of the patient's symptoms [Practice Guideline], [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "31504429",
+          "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS).",
+          "journal": "European heart journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+        },
+        {
+          "pmid": "37207830",
+          "title": "Acute pulmonary embolism: Diagnosis and management.",
+          "journal": "Indian heart journal",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37207830/"
+        },
+        {
+          "pmid": "38830402",
+          "title": "Management Strategies for Acute Pulmonary Embolism in the ICU.",
+          "journal": "Chest",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38830402/"
+        },
+        {
+          "pmid": "40425077",
+          "title": "Contemporary management of acute pulmonary embolism.",
+          "journal": "International journal of cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40425077/"
+        },
+        {
+          "pmid": "35202207",
+          "title": "Acute Pulmonary Embolism: Prognostic Role of Computed Tomography Pulmonary Angiography (CTPA).",
+          "journal": "Tomography (Ann Arbor, Mich.)",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35202207/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 11.425,
+    "prompt_tokens": 3583,
+    "completion_tokens": 329,
+    "pubmed_errors": []
+  }
+}

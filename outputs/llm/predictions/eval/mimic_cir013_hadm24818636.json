@@ -1,0 +1,67 @@
+{
+  "candidates": [
+    {
+      "label": "ACUTE PULMONARY EMBOLISM",
+      "icd": "",
+      "ccsr": "CIR013",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "weak",
+      "reasoning": "The patient's lab values do not indicate classic signs of acute pulmonary embolism, such as elevated D-dimer or hypoxemia. Additionally, there are no specific symptoms provided that would suggest PE.",
+      "contradicting_evidence": [
+        "No signs of hypoxemia or elevated D-dimer levels noted.",
+        "Patient's hemoglobin is low, which could suggest other conditions."
+      ],
+      "suggested_tests": [
+        "D-dimer test",
+        "CT pulmonary angiography",
+        "Echocardiogram"
+      ],
+      "pubmed_summary": "The literature emphasizes the variability in presentation and management of acute pulmonary embolism, highlighting the need for imaging like CTPA for diagnosis, which is not supported by the current lab findings [Practice Guideline], [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "31504429",
+          "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS).",
+          "journal": "European heart journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+        },
+        {
+          "pmid": "37207830",
+          "title": "Acute pulmonary embolism: Diagnosis and management.",
+          "journal": "Indian heart journal",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37207830/"
+        },
+        {
+          "pmid": "38830402",
+          "title": "Management Strategies for Acute Pulmonary Embolism in the ICU.",
+          "journal": "Chest",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38830402/"
+        },
+        {
+          "pmid": "40425077",
+          "title": "Contemporary management of acute pulmonary embolism.",
+          "journal": "International journal of cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40425077/"
+        },
+        {
+          "pmid": "35202207",
+          "title": "Acute Pulmonary Embolism: Prognostic Role of Computed Tomography Pulmonary Angiography (CTPA).",
+          "journal": "Tomography (Ann Arbor, Mich.)",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35202207/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 8.413,
+    "prompt_tokens": 2339,
+    "completion_tokens": 205,
+    "pubmed_errors": []
+  }
+}

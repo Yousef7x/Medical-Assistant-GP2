@@ -1,0 +1,43 @@
+{
+  "candidates": [
+    {
+      "label": "CORONARY ATHEROSCLEROSIS AND OTHER HEART DISEASE",
+      "icd": "",
+      "ccsr": "CIR011",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient's age and lab values, including elevated LD levels, may suggest underlying cardiovascular issues. However, there are no direct symptoms or specific lab findings indicating coronary atherosclerosis.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Cardiac stress test",
+        "Coronary angiography",
+        "Echocardiogram"
+      ],
+      "pubmed_summary": "The literature indicates a correlation between coronary atherosclerosis and various comorbidities, particularly in older patients, but does not provide direct evidence linking the patient's lab results to this condition [Case Reports].",
+      "pubmed_citations": [
+        {
+          "pmid": "32140185",
+          "title": "Evaluation of machine learning methodology for the prediction of healthcare resource utilization and healthcare costs in patients with critical limb ischemia-is preventive and personalized approach on the horizon?",
+          "journal": "The EPMA journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140185/"
+        },
+        {
+          "pmid": "30617498",
+          "title": "An Implementation and Visualization of the Tree-Based Scan Statistic for Safety Event Monitoring in Longitudinal Electronic Health Data.",
+          "journal": "Drug safety",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30617498/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 6.712,
+    "prompt_tokens": 2543,
+    "completion_tokens": 177,
+    "pubmed_errors": []
+  }
+}

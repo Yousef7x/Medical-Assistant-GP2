@@ -1,0 +1,25 @@
+{
+  "best_hyperparams": {
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 226
+  },
+  "test_metrics": {
+    "top1": 0.4077,
+    "top3": 0.6224,
+    "macro_f1": 0.315,
+    "weighted_f1": 0.3807
+  },
+  "top1_conf_stats": {
+    "top1_conf_mean": 0.4329404830932617,
+    "top1_conf_p10": 0.14025422930717468,
+    "top1_conf_p25": 0.21410709619522095,
+    "top1_conf_correct_p10": 0.21182206273078918,
+    "top1_conf_wrong_p90": 0.6464889049530029,
+    "wrong_count": 10164,
+    "random_baseline": 0.017857142857142856
+  },
+  "n_test": 17160,
+  "n_classes": 56,
+  "final_train_sec": 173.1
+}

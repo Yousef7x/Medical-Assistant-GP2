@@ -1,0 +1,117 @@
+{
+  "candidates": [
+    {
+      "label": "Possible NSTEMI / STEMI",
+      "icd": "I21",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's symptoms, including chest pain and shortness of breath, along with elevated troponin levels, strongly suggest an acute myocardial infarction. The literature supports the importance of recognizing NSTEMI, especially in older patients, and highlights the need for timely intervention.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "ECG",
+        "coronary angiography",
+        "repeat troponin levels"
+      ],
+      "pubmed_summary": "Recent literature emphasizes the need for improved recognition of NSTEMI and its management, particularly in older patients, as many may not present with classic STEMI criteria but still have significant underlying pathology [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "39818676",
+          "title": "ECG Patterns of Occlusion Myocardial Infarction: A Narrative Review.",
+          "journal": "Annals of emergency medicine",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39818676/"
+        },
+        {
+          "pmid": "37009192",
+          "title": "Arrhythmias After Acute Myocardial Infarction.",
+          "journal": "The Yale journal of biology and medicine",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37009192/"
+        },
+        {
+          "pmid": "33305709",
+          "title": "Myocardial Infarction with and without ST-segment Elevation: a Contemporary Reappraisal of Similarities and Differences.",
+          "journal": "Current cardiology reviews",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33305709/"
+        },
+        {
+          "pmid": "39274412",
+          "title": "OMI/NOMI: Time for a New Classification of Acute Myocardial Infarction.",
+          "journal": "Journal of clinical medicine",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39274412/"
+        },
+        {
+          "pmid": "33308915",
+          "title": "Comparison of the ST-Elevation Myocardial Infarction (STEMI) vs. NSTEMI and Occlusion MI (OMI) vs. NOMI Paradigms of Acute MI.",
+          "journal": "The Journal of emergency medicine",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33308915/"
+        }
+      ]
+    },
+    {
+      "label": "ACUTE MYOCARDIAL INFARCTION",
+      "icd": "",
+      "ccsr": "CIR009",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's lab results, including elevated troponin and CK-MB levels, along with clinical symptoms, are consistent with an acute myocardial infarction diagnosis. The literature discusses the evolving understanding and management of myocardial infarction, reinforcing the relevance of the patient's presentation.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "ECG",
+        "coronary angiography",
+        "cardiac MRI"
+      ],
+      "pubmed_summary": "The literature highlights the critical nature of acute myocardial infarction and the importance of timely diagnosis and treatment, particularly in older patients, aligning with the patient's clinical presentation and lab findings [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "37724944",
+          "title": "Acute Myocardial Infarction: Etiologies and Mimickers in Young Patients.",
+          "journal": "Journal of the American Heart Association",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37724944/"
+        },
+        {
+          "pmid": "28886621",
+          "title": "2017 ESC Guidelines for the management of acute myocardial infarction in patients presenting with ST-segment elevation: The Task Force for the management of acute myocardial infarction in patients presenting with ST-segment elevation of the European Society of Cardiology (ESC).",
+          "journal": "European heart journal",
+          "year": 2018,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28886621/"
+        },
+        {
+          "pmid": "35882613",
+          "title": "Treatment strategies of acute myocardial infarction: updates on revascularization, pharmacological therapy, and beyond.",
+          "journal": "Journal of cardiology",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35882613/"
+        },
+        {
+          "pmid": "28538121",
+          "title": "Acute Myocardial Infarction.",
+          "journal": "The New England journal of medicine",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28538121/"
+        },
+        {
+          "pmid": "28582209",
+          "title": "Acute Myocardial Infarction/Thrombectomy.",
+          "journal": "Interventional cardiology clinics",
+          "year": 2016,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28582209/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 15.719,
+    "prompt_tokens": 5115,
+    "completion_tokens": 352,
+    "pubmed_errors": []
+  }
+}

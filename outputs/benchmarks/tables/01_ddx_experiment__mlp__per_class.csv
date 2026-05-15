@@ -1,0 +1,50 @@
+pathology,n_val,recall,F1
+Acute rhinosinusitis,141,0.759,0.811
+Chronic rhinosinusitis,205,0.922,0.883
+Unstable angina,207,0.966,0.983
+Acute laryngitis,257,0.984,0.992
+Possible NSTEMI / STEMI,222,0.995,0.998
+Acute pulmonary edema,189,1.0,1.0
+Acute otitis media,262,1.0,1.0
+Acute dystonic reactions,248,1.0,1.0
+Anemia,521,1.0,1.0
+Atrial fibrillation,197,1.0,1.0
+Boerhaave,157,1.0,1.0
+Bronchiectasis,175,1.0,1.0
+Bronchiolitis,2,1.0,1.0
+Bronchitis,267,1.0,1.0
+Allergic sinusitis,161,1.0,1.0
+Acute COPD exacerbation / infection,157,1.0,1.0
+Chagas,85,1.0,1.0
+Cluster headache,214,1.0,1.0
+Croup,20,1.0,1.0
+Ebola,7,1.0,1.0
+Epiglottitis,170,1.0,1.0
+GERD,259,1.0,1.0
+Guillain-Barré syndrome,193,1.0,1.0
+HIV (initial infection),291,1.0,1.0
+Influenza,271,1.0,1.0
+Inguinal hernia,199,1.0,1.0
+Larygospasm,50,1.0,1.0
+Localized edema,279,1.0,1.0
+Myasthenia gravis,163,1.0,1.0
+Myocarditis,117,1.0,1.0
+Bronchospasm / acute asthma exacerbation,167,1.0,1.0
+Anaphylaxis,283,1.0,1.0
+Pancreatic neoplasm,195,1.0,1.0
+PSVT,179,1.0,1.0
+Pericarditis,229,1.0,1.0
+Panic attack,244,1.0,1.0
+Pulmonary embolism,281,1.0,1.0
+Pulmonary neoplasm,143,1.0,1.0
+SLE,119,1.0,1.0
+Pneumonia,263,1.0,1.0
+Sarcoidosis,229,1.0,1.0
+Scombroid food poisoning,170,1.0,1.0
+Spontaneous rib fracture,59,1.0,1.0
+Spontaneous pneumothorax,106,1.0,1.0
+Stable angina,177,1.0,0.978
+Tuberculosis,152,1.0,1.0
+URTI,654,1.0,1.0
+Viral pharyngitis,623,1.0,0.997
+Whooping cough,41,1.0,1.0

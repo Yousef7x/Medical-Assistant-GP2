@@ -1,0 +1,3 @@
+encoder,precision,recall,f1
+bge-small,0.8471,0.95,0.8932
+biolord,0.8695,0.9529,0.9079

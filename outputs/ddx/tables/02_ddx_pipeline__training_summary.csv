@@ -1,0 +1,2 @@
+notebook,model,n_features,n_classes,top1_acc,top3_acc,macro_f1,weighted_f1,n_test,top1_conf_correct_p10,top1_conf_wrong_p90,train_sec,timestamp
+02_ddx_pipeline,xgboost,915,49,0.9976,1.0,0.9971,0.9976,134529,0.9999610185623169,0.9779128432273865,174.1,2026-05-08 22:18:28

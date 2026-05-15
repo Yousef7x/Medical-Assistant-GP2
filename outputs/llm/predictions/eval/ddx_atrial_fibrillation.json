@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "label": "Atrial fibrillation",
+      "icd": "I48.91",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient reports feeling their heart beating irregularly, which is a common symptom of atrial fibrillation. Additionally, the absence of recent travel and the presence of COPD and diabetes may contribute to the risk of developing this arrhythmia.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Electrocardiogram (ECG)",
+        "Holter monitor",
+        "Echocardiogram"
+      ],
+      "pubmed_summary": "The literature discusses various aspects of atrial fibrillation, including its epidemiology and treatment strategies, which support the relevance of the patient's symptoms in the context of this condition [Review], [Meta-Analysis].",
+      "pubmed_citations": [
+        {
+          "pmid": "40034815",
+          "title": "Perioperative atrial fibrillation.",
+          "journal": "BJA education",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40034815/"
+        },
+        {
+          "pmid": "38442287",
+          "title": "Frailty, genetic predisposition, and incident atrial fibrillation.",
+          "journal": "European heart journal",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38442287/"
+        },
+        {
+          "pmid": "28916675",
+          "title": "Atrial Fibrillation and Microbleeds.",
+          "journal": "Stroke",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28916675/"
+        },
+        {
+          "pmid": "40701674",
+          "title": "Anticoagulants for Atrial Fibrillation in Survivors of Intracranial Hemorrhage: A Meta-Analysis of Randomized Trials.",
+          "journal": "Journal of the American College of Cardiology",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40701674/"
+        },
+        {
+          "pmid": "30561633",
+          "title": "Atrial fibrillation ablation in heart failure.",
+          "journal": "European heart journal",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30561633/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 6.006,
+    "prompt_tokens": 1238,
+    "completion_tokens": 179,
+    "pubmed_errors": []
+  }
+}

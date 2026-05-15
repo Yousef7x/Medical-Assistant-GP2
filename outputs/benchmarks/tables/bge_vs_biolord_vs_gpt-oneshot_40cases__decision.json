@@ -1,0 +1,11 @@
+{
+  "final_decision": "v2_retrieval_verifier",
+  "encoder_winner": "biolord",
+  "sim_floor": 0.7,
+  "top_k_per_chunk": 5,
+  "shortlist_cap": 70,
+  "cap_rationale": "Benchmark ran at cap = 47 (max evidence count per case in DDXPlus, the dataset natural cap). Locked at 70 in production for safety margin against future patients with higher evidence counts.",
+  "verifier_model": "gpt-4o-mini",
+  "n_cases": 40,
+  "random_seed": 42
+}

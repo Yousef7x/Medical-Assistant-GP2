@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "label": "ACUTE MYOCARDIAL INFARCTION",
+      "icd": "",
+      "ccsr": "CIR009",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient presents with elevated troponin T levels (3.75 ng/mL) and elevated creatine kinase MB isoenzyme (170 ng/mL), which are indicative of myocardial injury. Additionally, the patient's age and laboratory findings suggest a significant risk for acute myocardial infarction.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "ECG",
+        "Cardiac catheterization",
+        "Echocardiogram"
+      ],
+      "pubmed_summary": "Recent literature emphasizes the importance of recognizing myocardial infarction in older patients, with elevated biomarkers like troponin and CK-MB being critical for diagnosis [Review, Journal of the American Heart Association, 2023; Review, The New England Journal of Medicine, 2017].",
+      "pubmed_citations": [
+        {
+          "pmid": "37724944",
+          "title": "Acute Myocardial Infarction: Etiologies and Mimickers in Young Patients.",
+          "journal": "Journal of the American Heart Association",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37724944/"
+        },
+        {
+          "pmid": "28886621",
+          "title": "2017 ESC Guidelines for the management of acute myocardial infarction in patients presenting with ST-segment elevation: The Task Force for the management of acute myocardial infarction in patients presenting with ST-segment elevation of the European Society of Cardiology (ESC).",
+          "journal": "European heart journal",
+          "year": 2018,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28886621/"
+        },
+        {
+          "pmid": "35882613",
+          "title": "Treatment strategies of acute myocardial infarction: updates on revascularization, pharmacological therapy, and beyond.",
+          "journal": "Journal of cardiology",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35882613/"
+        },
+        {
+          "pmid": "28538121",
+          "title": "Acute Myocardial Infarction.",
+          "journal": "The New England journal of medicine",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28538121/"
+        },
+        {
+          "pmid": "28582209",
+          "title": "Acute Myocardial Infarction/Thrombectomy.",
+          "journal": "Interventional cardiology clinics",
+          "year": 2016,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28582209/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 7.219,
+    "prompt_tokens": 2224,
+    "completion_tokens": 204,
+    "pubmed_errors": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "candidates": [
+    {
+      "label": "Pneumonia",
+      "icd": "j17, j18",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient reports symptoms consistent with pneumonia, such as cough and shortness of breath. The literature highlights the increased risk of pneumonia in older adults, which aligns with the patient's age and potential comorbidities.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Chest X-ray",
+        "Sputum culture",
+        "Complete blood count"
+      ],
+      "pubmed_summary": "The literature emphasizes the high morbidity and mortality of pneumonia in the elderly, particularly due to age-related immune changes and comorbidities, supporting the candidate diagnosis [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "35488832",
+          "title": "Aspiration pneumonia.",
+          "journal": "Revista espanola de quimioterapia : publicacion oficial de la Sociedad Espanola de Quimioterapia",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35488832/"
+        },
+        {
+          "pmid": "30955516",
+          "title": "Community-acquired Pneumonia and Hospital-acquired Pneumonia.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955516/"
+        },
+        {
+          "pmid": "38634891",
+          "title": "Challenges in the treatment of pediatric Mycoplasma pneumoniae pneumonia.",
+          "journal": "European journal of pediatrics",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38634891/"
+        }
+      ]
+    },
+    {
+      "label": "PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS)",
+      "icd": "",
+      "ccsr": "RSP002",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "Similar to the first candidate, the patient's symptoms of cough and shortness of breath suggest pneumonia. The literature supports the prevalence of pneumonia in older adults, which is relevant given the patient's age.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Chest X-ray",
+        "Sputum culture",
+        "Complete blood count"
+      ],
+      "pubmed_summary": "The evidence indicates that pneumonia is a significant health concern in older populations, with various risk factors contributing to its incidence, thus supporting this diagnosis [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "35488832",
+          "title": "Aspiration pneumonia.",
+          "journal": "Revista espanola de quimioterapia : publicacion oficial de la Sociedad Espanola de Quimioterapia",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35488832/"
+        },
+        {
+          "pmid": "30955516",
+          "title": "Community-acquired Pneumonia and Hospital-acquired Pneumonia.",
+          "journal": "The Medical clinics of North America",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955516/"
+        },
+        {
+          "pmid": "38634891",
+          "title": "Challenges in the treatment of pediatric Mycoplasma pneumoniae pneumonia.",
+          "journal": "European journal of pediatrics",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38634891/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 11.511,
+    "prompt_tokens": 4122,
+    "completion_tokens": 319,
+    "pubmed_errors": []
+  }
+}

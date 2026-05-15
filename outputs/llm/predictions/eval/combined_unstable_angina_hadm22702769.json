@@ -1,0 +1,89 @@
+{
+  "candidates": [
+    {
+      "label": "Unstable angina",
+      "icd": "I20.0",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient presents with chest pain at rest, worsening symptoms with exertion, and significant pain intensity, all of which are indicative of unstable angina. The literature emphasizes the importance of recognizing these symptoms in the context of acute coronary syndromes.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "ECG",
+        "Cardiac biomarkers",
+        "Coronary angiography"
+      ],
+      "pubmed_summary": "The literature supports the diagnosis of unstable angina as a critical component of acute coronary syndromes, highlighting the need for prompt identification and management in patients presenting with chest pain and associated symptoms [Practice Guideline], [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "37622654",
+          "title": "2023 ESC Guidelines for the management of acute coronary syndromes.",
+          "journal": "European heart journal",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37622654/"
+        },
+        {
+          "pmid": "36396216",
+          "title": "Management of Acute Coronary Syndrome.",
+          "journal": "Emergency medicine clinics of North America",
+          "year": 2022,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36396216/"
+        },
+        {
+          "pmid": "32860058",
+          "title": "2020 ESC Guidelines for the management of acute coronary syndromes in patients presenting without persistent ST-segment elevation.",
+          "journal": "European heart journal",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32860058/"
+        },
+        {
+          "pmid": "26320110",
+          "title": "2015 ESC Guidelines for the management of acute coronary syndromes in patients presenting without persistent ST-segment elevation: Task Force for the Management of Acute Coronary Syndromes in Patients Presenting without Persistent ST-Segment Elevation of the European Society of Cardiology (ESC).",
+          "journal": "European heart journal",
+          "year": 2016,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26320110/"
+        }
+      ]
+    },
+    {
+      "label": "CORONARY ATHEROSCLEROSIS AND OTHER HEART DISEASE",
+      "icd": "",
+      "ccsr": "CIR011",
+      "source": "lab",
+      "original_confidence": null,
+      "support_strength": "moderate",
+      "reasoning": "The patient's age, sex, and symptoms, along with lab values indicating potential cardiovascular strain, suggest underlying coronary atherosclerosis. However, specific evidence linking the patient's current presentation directly to this diagnosis is less definitive.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "Lipid panel",
+        "Stress test",
+        "Coronary angiography"
+      ],
+      "pubmed_summary": "The literature indicates a strong association between coronary atherosclerosis and various cardiovascular symptoms, particularly in older patients with risk factors such as hypertension and diabetes [Evaluation of machine learning methodology], [Implementation and Visualization].",
+      "pubmed_citations": [
+        {
+          "pmid": "32140185",
+          "title": "Evaluation of machine learning methodology for the prediction of healthcare resource utilization and healthcare costs in patients with critical limb ischemia-is preventive and personalized approach on the horizon?",
+          "journal": "The EPMA journal",
+          "year": 2020,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32140185/"
+        },
+        {
+          "pmid": "30617498",
+          "title": "An Implementation and Visualization of the Tree-Based Scan Statistic for Safety Event Monitoring in Longitudinal Electronic Health Data.",
+          "journal": "Drug safety",
+          "year": 2019,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30617498/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 9.533,
+    "prompt_tokens": 3671,
+    "completion_tokens": 347,
+    "pubmed_errors": []
+  }
+}

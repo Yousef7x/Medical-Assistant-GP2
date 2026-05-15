@@ -1,0 +1,16 @@
+case_id,modality,truth,support_strength,passed,latency_s
+ddx_pneumonia,speech,Pneumonia,moderate,True,8.524
+ddx_possible_nstemi_stemi,speech,Possible NSTEMI / STEMI,strong,True,7.069
+ddx_atrial_fibrillation,speech,Atrial fibrillation,strong,True,6.006
+ddx_unstable_angina,speech,Unstable angina,strong,True,12.894
+ddx_pulmonary_embolism,speech,Pulmonary embolism,strong,True,8.836
+mimic_rsp002_hadm27053320,lab,RSP002 — PNEUMONIA (EXCEPT THAT CAUSED BY TUBERCULOSIS),moderate,True,6.326
+mimic_cir009_hadm24982426,lab,CIR009 — ACUTE MYOCARDIAL INFARCTION,strong,True,7.219
+mimic_cir017_hadm29678536,lab,CIR017 — CARDIAC DYSRHYTHMIAS,moderate,True,5.894
+mimic_cir011_hadm22702769,lab,CIR011 — CORONARY ATHEROSCLEROSIS AND OTHER HEART DISEASE,moderate,True,6.712
+mimic_cir013_hadm24818636,lab,CIR013 — ACUTE PULMONARY EMBOLISM,weak,False,8.413
+combined_pneumonia_hadm27053320,combined,Pneumonia / RSP002,moderate/moderate,True,11.511
+combined_possible_nstemi_stemi_hadm24982426,combined,Possible NSTEMI / STEMI / CIR009,strong/strong,True,15.719
+combined_atrial_fibrillation_hadm29678536,combined,Atrial fibrillation / CIR017,strong/moderate,True,12.968
+combined_unstable_angina_hadm22702769,combined,Unstable angina / CIR011,strong/moderate,True,9.533
+combined_pulmonary_embolism_hadm24818636,combined,Pulmonary embolism / CIR013,strong/strong,True,11.425

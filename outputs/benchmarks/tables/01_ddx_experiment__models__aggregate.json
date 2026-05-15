@@ -1,0 +1,36 @@
+{
+  "config": {
+    "notebook_stem": "01_ddx_experiment",
+    "train_size": 50000,
+    "val_size": 10000,
+    "top_k": 3,
+    "random_seed": 42
+  },
+  "results": [
+    {
+      "model": "XGBoost",
+      "top1_acc": 0.9958,
+      "top3_acc": 1.0,
+      "macro_f1": 0.9951,
+      "weighted_f1": 0.9957,
+      "train_sec": 18.11
+    },
+    {
+      "model": "MLP",
+      "top1_acc": 0.9938,
+      "top3_acc": 1.0,
+      "macro_f1": 0.9927,
+      "weighted_f1": 0.9937,
+      "train_sec": 42.04
+    },
+    {
+      "model": "SVM",
+      "top1_acc": 0.9936,
+      "top3_acc": 1.0,
+      "macro_f1": 0.9919,
+      "weighted_f1": 0.9933,
+      "train_sec": 454.43
+    }
+  ],
+  "timestamp": "2026-05-08 21:52:35"
+}

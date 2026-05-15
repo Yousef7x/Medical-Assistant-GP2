@@ -1,0 +1,99 @@
+# --- macOS / IDE noise ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Gradio runtime cache (self-signed share-link certs, etc.) ---
+.gradio/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cert
+*.credentials
+id_rsa*
+*_rsa
+credentials*.json
+service-account*.json
+*secret*.json
+*secret*.txt
+*token*.json
+*token*.txt
+.secrets/
+.credentials/
+
+# --- Local assistant/tooling state ---
+.claude/
+.codex/
+
+# --- Source datasets (not redistributable) ---
+data/raw/
+models/
+checkpoints/
+
+# --- Runtime session logs ---
+# Keep report-facing outputs trackable, but session logs can include raw
+# transcripts, patient IDs, and run-level audit details.
+outputs/sessions/
+
+# --- MIMIC-derived files (PhysioNet Credentialed license) ---
+# MIMIC-derived datasets/models should be treated as sensitive and shared
+# through PhysioNet under the same agreement as the source data.
+data/processed/mimic_demo.parquet
+data/artifacts/mimic_best_model.pkl
+data/artifacts/mimic_best_label_encoder.pkl
+data/artifacts/mimic_inference_schema.json
+data/artifacts/mimic_training_meta.json
+data/artifacts/mimic_ccsr_to_icd.json
+
+# --- Heavy model formats (block anywhere) ---
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# --- OS-specific Drive cruft ---
+*.icloud
+.Spotlight-V100
+.Trashes
+
+# --- Internal docs (not for GitHub) ---
+# Only README.md files are public; every other internal .md (CLAUDE / AGENTS
+# / DECISIONS / chunking_mitigations / specs / plans / code-review notes /
+# DB+UI design notes) stays local.
+CLAUDE.md
+AGENTS.md
+DECISIONS.md
+chunking_mitigations.md
+docs/superpowers/
+docs/code-review-changes.md
+docs/db_ui_session_changes.md
+docs/notes/
+
+# --- Demo DB (runtime state; recreated on first import of src.db) ---
+data/app.db

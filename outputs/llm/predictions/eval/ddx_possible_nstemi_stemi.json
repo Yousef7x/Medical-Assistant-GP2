@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "label": "Possible NSTEMI / STEMI",
+      "icd": "I21",
+      "ccsr": "",
+      "source": "speech",
+      "original_confidence": null,
+      "support_strength": "strong",
+      "reasoning": "The patient's symptoms, including chest pain, shortness of breath, and nausea, align with typical presentations of myocardial infarction. The literature emphasizes the importance of recognizing NSTEMI, especially in patients who may not meet traditional STEMI criteria.",
+      "contradicting_evidence": [],
+      "suggested_tests": [
+        "ECG",
+        "troponin levels",
+        "coronary angiography"
+      ],
+      "pubmed_summary": "The retrieved literature discusses the complexities of diagnosing NSTEMI and STEMI, highlighting that many NSTEMI cases may present with acute coronary occlusion, which is critical for timely intervention [Review].",
+      "pubmed_citations": [
+        {
+          "pmid": "39818676",
+          "title": "ECG Patterns of Occlusion Myocardial Infarction: A Narrative Review.",
+          "journal": "Annals of emergency medicine",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39818676/"
+        },
+        {
+          "pmid": "37009192",
+          "title": "Arrhythmias After Acute Myocardial Infarction.",
+          "journal": "The Yale journal of biology and medicine",
+          "year": 2023,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37009192/"
+        },
+        {
+          "pmid": "33305709",
+          "title": "Myocardial Infarction with and without ST-segment Elevation: a Contemporary Reappraisal of Similarities and Differences.",
+          "journal": "Current cardiology reviews",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33305709/"
+        },
+        {
+          "pmid": "39274412",
+          "title": "OMI/NOMI: Time for a New Classification of Acute Myocardial Infarction.",
+          "journal": "Journal of clinical medicine",
+          "year": 2024,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39274412/"
+        },
+        {
+          "pmid": "33308915",
+          "title": "Comparison of the ST-Elevation Myocardial Infarction (STEMI) vs. NSTEMI and Occlusion MI (OMI) vs. NOMI Paradigms of Acute MI.",
+          "journal": "The Journal of emergency medicine",
+          "year": 2021,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33308915/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "latency_s": 7.069,
+    "prompt_tokens": 3527,
+    "completion_tokens": 176,
+    "pubmed_errors": []
+  }
+}
